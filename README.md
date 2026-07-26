@@ -1,5 +1,5 @@
 # vinext-starter
-
+这是一次 Codex PR 审查测试。
 A clean full-stack starter running on
 [vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and
 Drizzle support.
